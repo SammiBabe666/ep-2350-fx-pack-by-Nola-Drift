@@ -1,0 +1,45 @@
+{
+  "pos": 3,
+  "name": "SAINT IN RUINS",
+  "comment": "Wide ping-pong echoes decaying into a long dark tail. Handle raises feedback, shake throws the echoes forward.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "DELAY",
+      "time": 0.8,
+      "echo": 0.4,
+      "lowpass-cutoff": 0.35,
+      "highpass-cutoff": 0.2,
+      "wet-level": 0.35,
+      "dry-level": 1.0,
+      "cross-feed": 0.6
+    },
+    {
+      "effect": "REVERB",
+      "time": 0.85,
+      "wet-level": 0.4,
+      "dry-level": 0.75,
+      "highpass-cutoff": 0.25
+    }
+  ],
+  "handle": {
+    "row": 1,
+    "param": "echo",
+    "depth": 0.4
+  },
+  "shake": {
+    "row": 1,
+    "param": "wet-level",
+    "depth": 0.6
+  },
+  "lfo": {
+    "row": 1,
+    "param": "cross-feed",
+    "depth": 0.2,
+    "shape": "sine",
+    "speed": 0.2,
+    "phase": 0
+  }
+}

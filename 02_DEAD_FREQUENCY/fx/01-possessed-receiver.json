@@ -1,0 +1,41 @@
+{
+  "pos": 0,
+  "name": "POSSESSED RECEIVER",
+  "comment": "Buried, overdriven radio. Handle clears the signal, shake pushes the drive, random LFO flutters the band.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "HIGHPASS",
+      "cutoff": 0.15
+    },
+    {
+      "effect": "DIST",
+      "amount": 14.0,
+      "mix": 0.55
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.18
+    }
+  ],
+  "handle": {
+    "row": 3,
+    "param": "cutoff",
+    "depth": 0.65
+  },
+  "shake": {
+    "row": 2,
+    "param": "amount",
+    "depth": 14.0
+  },
+  "lfo": {
+    "row": 3,
+    "param": "cutoff",
+    "depth": 0.05,
+    "shape": "random",
+    "speed": 6.0,
+    "phase": 0
+  }
+}

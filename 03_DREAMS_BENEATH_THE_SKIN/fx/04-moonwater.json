@@ -1,0 +1,45 @@
+{
+  "pos": 3,
+  "name": "MOONWATER",
+  "comment": "Wide drifting echoes into a soft hall. Handle stretches delay time (with pitch smear), shake opens the wash.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "DELAY",
+      "time": 0.6,
+      "echo": 0.5,
+      "lowpass-cutoff": 0.45,
+      "highpass-cutoff": 0.2,
+      "wet-level": 0.35,
+      "dry-level": 1.0,
+      "cross-feed": 0.7
+    },
+    {
+      "effect": "REVERB",
+      "time": 0.8,
+      "wet-level": 0.35,
+      "dry-level": 0.8,
+      "highpass-cutoff": 0.2
+    }
+  ],
+  "handle": {
+    "row": 1,
+    "param": "time",
+    "depth": 0.4
+  },
+  "shake": {
+    "row": 2,
+    "param": "wet-level",
+    "depth": 0.55
+  },
+  "lfo": {
+    "row": 1,
+    "param": "cross-feed",
+    "depth": 0.2,
+    "shape": "sine",
+    "speed": 0.1,
+    "phase": 0
+  }
+}

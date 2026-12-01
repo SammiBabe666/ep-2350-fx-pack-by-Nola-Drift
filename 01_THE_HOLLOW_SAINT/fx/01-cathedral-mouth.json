@@ -1,0 +1,40 @@
+{
+  "pos": 0,
+  "name": "CATHEDRAL MOUTH",
+  "comment": "Dark echo into a huge hall. Handle lengthens the room, shake floods the reverb.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "HIGHPASS",
+      "cutoff": 0.08
+    },
+    {
+      "effect": "DELAY",
+      "time": 0.45,
+      "echo": 0.35,
+      "lowpass-cutoff": 0.4,
+      "highpass-cutoff": 0.15,
+      "wet-level": 0.25,
+      "dry-level": 1.0
+    },
+    {
+      "effect": "REVERB",
+      "time": 0.6,
+      "wet-level": 0.45,
+      "dry-level": 0.8,
+      "highpass-cutoff": 0.2
+    }
+  ],
+  "handle": {
+    "row": 3,
+    "param": "time",
+    "depth": 0.35
+  },
+  "shake": {
+    "row": 3,
+    "param": "wet-level",
+    "depth": 0.5
+  }
+}

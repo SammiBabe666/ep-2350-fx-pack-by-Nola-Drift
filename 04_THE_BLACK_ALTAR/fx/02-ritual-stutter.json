@@ -1,0 +1,46 @@
+{
+  "pos": 1,
+  "name": "RITUAL STUTTER",
+  "comment": "Square LFO slams the lowpass open and shut for a chopped, gated voice. Handle speeds up the chop, shake adds grit.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.45
+    },
+    {
+      "effect": "DELAY",
+      "time": 0.18,
+      "echo": 0.3,
+      "lowpass-cutoff": 0.6,
+      "highpass-cutoff": 0.3,
+      "wet-level": 0.3,
+      "dry-level": 1.0
+    },
+    {
+      "effect": "DIST",
+      "amount": 3.0,
+      "mix": 0.0
+    }
+  ],
+  "handle": {
+    "target": "lfo",
+    "param": "speed",
+    "depth": 12.0
+  },
+  "shake": {
+    "row": 3,
+    "param": "mix",
+    "depth": 0.7
+  },
+  "lfo": {
+    "row": 1,
+    "param": "cutoff",
+    "depth": 0.5,
+    "shape": "square",
+    "speed": 4.0,
+    "phase": 0
+  }
+}

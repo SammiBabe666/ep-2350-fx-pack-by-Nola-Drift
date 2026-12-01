@@ -1,0 +1,45 @@
+{
+  "pos": 3,
+  "name": "THE SIGNAL DIES",
+  "comment": "Thin, far-away transmission. Handle opens the highpass back down to full voice, shake raises the echo.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "HIGHPASS",
+      "cutoff": 0.65
+    },
+    {
+      "effect": "DELAY",
+      "time": 0.5,
+      "echo": 0.5,
+      "lowpass-cutoff": 0.45,
+      "highpass-cutoff": 0.4,
+      "wet-level": 0.4,
+      "dry-level": 0.9
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.7
+    }
+  ],
+  "handle": {
+    "row": 1,
+    "param": "cutoff",
+    "depth": -0.6
+  },
+  "shake": {
+    "row": 2,
+    "param": "echo",
+    "depth": 0.4
+  },
+  "lfo": {
+    "row": 1,
+    "param": "cutoff",
+    "depth": 0.05,
+    "shape": "sine",
+    "speed": 0.2,
+    "phase": 0
+  }
+}

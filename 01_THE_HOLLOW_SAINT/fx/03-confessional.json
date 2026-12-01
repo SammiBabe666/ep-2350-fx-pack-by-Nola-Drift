@@ -1,0 +1,37 @@
+{
+  "pos": 2,
+  "name": "CONFESSIONAL",
+  "comment": "Voice behind a wooden screen. Handle opens the filter to reveal the voice, shake lets the grit through.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "DIST",
+      "amount": 4.0,
+      "mix": 0.2
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.15
+    },
+    {
+      "effect": "REVERB",
+      "time": 0.25,
+      "wet-level": 0.2,
+      "dry-level": 0.9,
+      "spring-mix": 0.6,
+      "highpass-cutoff": 0.2
+    }
+  ],
+  "handle": {
+    "row": 2,
+    "param": "cutoff",
+    "depth": 0.7
+  },
+  "shake": {
+    "row": 1,
+    "param": "mix",
+    "depth": 0.6
+  }
+}

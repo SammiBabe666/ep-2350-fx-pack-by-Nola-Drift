@@ -1,0 +1,42 @@
+{
+  "pos": 2,
+  "name": "DIGITAL EXORCISM",
+  "comment": "Low ring mod growl into grit. Handle sweeps the carrier from growl to metallic shriek, shake doubles the drive.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "RING",
+      "frequency": 70.0,
+      "mix": 0.5
+    },
+    {
+      "effect": "DIST",
+      "amount": 8.0,
+      "mix": 0.35
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.6
+    }
+  ],
+  "handle": {
+    "row": 1,
+    "param": "frequency",
+    "depth": 1400.0
+  },
+  "shake": {
+    "row": 2,
+    "param": "amount",
+    "depth": 16.0
+  },
+  "lfo": {
+    "row": 1,
+    "param": "frequency",
+    "depth": 20.0,
+    "shape": "sine",
+    "speed": 0.5,
+    "phase": 0
+  }
+}

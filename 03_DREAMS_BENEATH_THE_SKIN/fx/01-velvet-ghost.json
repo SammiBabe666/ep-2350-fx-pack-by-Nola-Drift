@@ -1,0 +1,39 @@
+{
+  "pos": 0,
+  "name": "VELVET GHOST",
+  "comment": "Warm, close and soft. Handle opens the filter, shake blooms the reverb, slow LFO makes the tone breathe.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.25
+    },
+    {
+      "effect": "REVERB",
+      "time": 0.55,
+      "wet-level": 0.35,
+      "dry-level": 0.85,
+      "highpass-cutoff": 0.15
+    }
+  ],
+  "handle": {
+    "row": 1,
+    "param": "cutoff",
+    "depth": 0.6
+  },
+  "shake": {
+    "row": 2,
+    "param": "wet-level",
+    "depth": 0.5
+  },
+  "lfo": {
+    "row": 1,
+    "param": "cutoff",
+    "depth": 0.04,
+    "shape": "sine",
+    "speed": 0.15,
+    "phase": 0
+  }
+}

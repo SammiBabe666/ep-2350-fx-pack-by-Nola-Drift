@@ -1,0 +1,44 @@
+{
+  "pos": 1,
+  "name": "THE CHOIR BELOW",
+  "comment": "Octave-down ghost voice in a dark hall. Handle bends the choir up toward a fourth below, LFO drifts it like a tired choir.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "HARMONY",
+      "pitch": 0.5,
+      "dry-level": 0.8
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.55
+    },
+    {
+      "effect": "REVERB",
+      "time": 0.75,
+      "wet-level": 0.5,
+      "dry-level": 0.7,
+      "highpass-cutoff": 0.2
+    }
+  ],
+  "handle": {
+    "row": 1,
+    "param": "pitch",
+    "depth": 0.25
+  },
+  "shake": {
+    "row": 3,
+    "param": "wet-level",
+    "depth": 0.45
+  },
+  "lfo": {
+    "row": 1,
+    "param": "pitch",
+    "depth": 0.01,
+    "shape": "sine",
+    "speed": 0.3,
+    "phase": 0
+  }
+}

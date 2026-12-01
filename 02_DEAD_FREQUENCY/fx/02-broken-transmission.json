@@ -1,0 +1,45 @@
+{
+  "pos": 1,
+  "name": "BROKEN TRANSMISSION",
+  "comment": "Frequency-shifted voice that never sits in tune, plus short slapback. Handle detunes the shift, shake spikes the feedback.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "HIGHPASS",
+      "cutoff": 0.2
+    },
+    {
+      "effect": "SSB",
+      "frequency": 120.0
+    },
+    {
+      "effect": "DELAY",
+      "time": 0.22,
+      "echo": 0.45,
+      "lowpass-cutoff": 0.5,
+      "highpass-cutoff": 0.3,
+      "wet-level": 0.3,
+      "dry-level": 1.0
+    }
+  ],
+  "handle": {
+    "row": 2,
+    "param": "frequency",
+    "depth": 900.0
+  },
+  "shake": {
+    "row": 3,
+    "param": "echo",
+    "depth": 0.4
+  },
+  "lfo": {
+    "row": 2,
+    "param": "frequency",
+    "depth": 60.0,
+    "shape": "random",
+    "speed": 3.0,
+    "phase": 0
+  }
+}

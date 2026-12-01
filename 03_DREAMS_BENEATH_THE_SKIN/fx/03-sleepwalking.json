@@ -1,0 +1,42 @@
+{
+  "pos": 2,
+  "name": "SLEEPWALKING",
+  "comment": "Samples play slow and an octave down with tape warble. Handle bends sample pitch back up, shake washes everything in reverb.",
+  "list": [
+    {
+      "effect": "SAMPLE",
+      "speed": 0.5,
+      "pitch": -12.0,
+      "level": 0.8
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.55
+    },
+    {
+      "effect": "REVERB",
+      "time": 0.7,
+      "wet-level": 0.4,
+      "dry-level": 0.8,
+      "highpass-cutoff": 0.2
+    }
+  ],
+  "handle": {
+    "row": 0,
+    "param": "pitch",
+    "depth": 12.0
+  },
+  "shake": {
+    "row": 2,
+    "param": "wet-level",
+    "depth": 0.5
+  },
+  "lfo": {
+    "row": 0,
+    "param": "pitch",
+    "depth": 0.3,
+    "shape": "sine",
+    "speed": 0.25,
+    "phase": 0
+  }
+}

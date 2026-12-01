@@ -1,0 +1,33 @@
+{
+  "pos": 0,
+  "name": "IRON TONGUE",
+  "comment": "Thin, cutting, aggressive. Handle drives the distortion from bite to scream, shake slams the mix fully wet.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "HIGHPASS",
+      "cutoff": 0.25
+    },
+    {
+      "effect": "DIST",
+      "amount": 6.0,
+      "mix": 0.6
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.75
+    }
+  ],
+  "handle": {
+    "row": 2,
+    "param": "amount",
+    "depth": 20.0
+  },
+  "shake": {
+    "row": 2,
+    "param": "mix",
+    "depth": 0.4
+  }
+}

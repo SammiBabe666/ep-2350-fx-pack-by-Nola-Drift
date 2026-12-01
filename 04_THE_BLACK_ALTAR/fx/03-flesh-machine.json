@@ -1,0 +1,41 @@
+{
+  "pos": 2,
+  "name": "FLESH MACHINE",
+  "comment": "Sub-audio ring mod becomes a mechanical throb, then metal. Handle raises the carrier, shake rips the filter open.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "RING",
+      "frequency": 30.0,
+      "mix": 0.55
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.5
+    },
+    {
+      "effect": "HIGHPASS",
+      "cutoff": 0.1
+    }
+  ],
+  "handle": {
+    "row": 1,
+    "param": "frequency",
+    "depth": 600.0
+  },
+  "shake": {
+    "row": 2,
+    "param": "cutoff",
+    "depth": 0.45
+  },
+  "lfo": {
+    "row": 1,
+    "param": "frequency",
+    "depth": 40.0,
+    "shape": "sawtooth",
+    "speed": 2.0,
+    "phase": 0
+  }
+}

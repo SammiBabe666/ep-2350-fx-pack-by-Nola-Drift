@@ -1,0 +1,43 @@
+{
+  "pos": 1,
+  "name": "OTHER SELF",
+  "comment": "A second you, slightly detuned. Handle pulls the double up to a fifth, shake lets the echoes run.",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "HARMONY",
+      "pitch": 1.0,
+      "dry-level": 0.85
+    },
+    {
+      "effect": "DELAY",
+      "time": 0.35,
+      "echo": 0.3,
+      "lowpass-cutoff": 0.5,
+      "highpass-cutoff": 0.2,
+      "wet-level": 0.3,
+      "dry-level": 1.0,
+      "cross-feed": 0.8
+    }
+  ],
+  "handle": {
+    "row": 1,
+    "param": "pitch",
+    "depth": 0.5
+  },
+  "shake": {
+    "row": 2,
+    "param": "echo",
+    "depth": 0.45
+  },
+  "lfo": {
+    "row": 1,
+    "param": "pitch",
+    "depth": 0.006,
+    "shape": "sine",
+    "speed": 0.4,
+    "phase": 0
+  }
+}
