@@ -1,5 +1,7 @@
 # EP-2350 FX-MIC: The Nola Drift FX Collection
 
+📖 **[Open the illustrated guide](https://sammibabe666.github.io/ep-2350-fx-pack-by-Nola-Drift/)**: install steps, controls, every preset, and a player for all 16 sounds.
+
 Four custom FX packs for the Teenage Engineering **EP-2350 FX-MIC**: gothic, haunted witch house, darkwave, industrial and ritual vocals. **16 effects and 16 original sounds**, each sound made for its effect.
 
 | Pack | Room | Effects (orange button 1–4) | Sounds (white button 1–4) | Size |
