@@ -8,7 +8,7 @@
     },
     {
       "effect": "LOWPASS",
-      "cutoff": 0.45
+      "cutoff": 0.5
     },
     {
       "effect": "DELAY",

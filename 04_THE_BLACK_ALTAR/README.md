@@ -53,7 +53,7 @@ A square LFO slams a filter open and shut, chopping the voice into a gated, rhyt
 | Row | Effect | Settings |
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
-| 1 | `LOWPASS` | cutoff 0.45 |
+| 1 | `LOWPASS` | cutoff 0.5 |
 | 2 | `DELAY` | time 0.18, echo 0.3, lowpass-cutoff 0.6, highpass-cutoff 0.3, wet-level 0.3, dry-level 1 |
 | 3 | `DIST` | amount 3, mix 0 |
 
@@ -66,7 +66,7 @@ Very low ring modulation becomes a mechanical throb; push it and the voice turns
 
 - **Handle:** RING frequency goes from 30 to 630. Throb rises into a metal drone.
 - **Shake:** LOWPASS cutoff goes from 0.5 to 0.95. Filter rips open.
-- **LFO:** sawtooth (speed 2) moves RING frequency ±40. Sawtooth ratchet on the ring frequency.
+- **LFO:** sawtooth (speed 2) moves RING frequency ±30. Sawtooth ratchet on the ring frequency.
 - **Use it for:** industrial vocal percussion, cyborg voices, mechanical textures.
 - **Its sound:** sample 3, *Coffin Nails*.
 

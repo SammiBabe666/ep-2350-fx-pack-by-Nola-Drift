@@ -73,7 +73,7 @@
         },
         {
           "effect": "HARMONY",
-          "pitch": 0.5,
+          "pitch": 0.51,
           "dry-level": 0.8
         },
         {
@@ -91,7 +91,7 @@
       "handle": {
         "row": 1,
         "param": "pitch",
-        "depth": 0.25
+        "depth": 0.24
       },
       "shake": {
         "row": 3,

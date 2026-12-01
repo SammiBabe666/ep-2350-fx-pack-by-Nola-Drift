@@ -42,7 +42,7 @@ Your voice steps into a vast stone nave. A dark, filtered echo sits just behind 
 
 A second voice sings an octave beneath you, like a choir buried under the floor. A slow drift keeps it from sounding like a pitch shifter, and a dark hall glues both voices together.
 
-- **Handle:** HARMONY pitch goes from 0.5 to 0.75. The under-voice glides up toward a fourth below.
+- **Handle:** HARMONY pitch goes from 0.51 to 0.75. The under-voice glides up toward a fourth below.
 - **Shake:** REVERB wet-level goes from 0.5 to 0.95. The hall floods.
 - **LFO:** sine (speed 0.3) moves HARMONY pitch ±0.01. Slow drift on the choir pitch, like a tired choir.
 - **Use it for:** sustained vowels, slow sung melodies, hummed drones.
@@ -53,7 +53,7 @@ A second voice sings an octave beneath you, like a choir buried under the floor.
 | Row | Effect | Settings |
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
-| 1 | `HARMONY` | pitch 0.5, dry-level 0.8 |
+| 1 | `HARMONY` | pitch 0.51, dry-level 0.8 |
 | 2 | `LOWPASS` | cutoff 0.55 |
 | 3 | `REVERB` | time 0.75, wet-level 0.5, dry-level 0.7, highpass-cutoff 0.2 |
 

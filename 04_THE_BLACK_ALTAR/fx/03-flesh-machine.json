@@ -33,7 +33,7 @@
   "lfo": {
     "row": 1,
     "param": "frequency",
-    "depth": 40.0,
+    "depth": 30.0,
     "shape": "sawtooth",
     "speed": 2.0,
     "phase": 0
