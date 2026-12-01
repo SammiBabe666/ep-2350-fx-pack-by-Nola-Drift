@@ -8,7 +8,7 @@ Run through this once per pack after installing. If something sounds wrong, note
 - [ ] Four WAVs present, named `1.wav`–`4.wav`, total under ~1 MB
 - [ ] Copied to the **root** of the fx-mic disk, then ejected
 
-## Per preset (orange button 0–3)
+## Per preset (orange button 1–4)
 
 Test each with these sources:
 

@@ -4,22 +4,22 @@
 
 | Pack | Slot | File | Sound | Mode | Length | Size | Made for |
 |---|---|---|---|---|---|---|---|
-| THE HOLLOW SAINT | 0 | `1.wav` | Vesper Toll | `oneshot` | 6.2 s | 267 KB | CATHEDRAL MOUTH |
-| THE HOLLOW SAINT | 1 | `2.wav` | Hollow Choir | `hold` | 4.5 s | 193 KB | THE CHOIR BELOW |
-| THE HOLLOW SAINT | 2 | `3.wav` | Rosary | `oneshot` | 3.9 s | 168 KB | CONFESSIONAL |
-| THE HOLLOW SAINT | 3 | `4.wav` | Ruin Drone | `startstop` | 6.0 s | 258 KB | SAINT IN RUINS |
-| DEAD FREQUENCY | 0 | `1.wav` | Tuning Sweep | `oneshot` | 4.7 s | 202 KB | POSSESSED RECEIVER |
-| DEAD FREQUENCY | 1 | `2.wav` | Séance Code | `oneshot` | 4.9 s | 211 KB | BROKEN TRANSMISSION |
-| DEAD FREQUENCY | 2 | `3.wav` | Demon Scream | `hold` | 4.2 s | 180 KB | DIGITAL EXORCISM |
-| DEAD FREQUENCY | 3 | `4.wav` | Dead Air | `startstop` | 5.7 s | 245 KB | THE SIGNAL DIES |
-| DREAMS BENEATH THE SKIN | 0 | `1.wav` | Velvet Breath | `oneshot` | 4.5 s | 193 KB | VELVET GHOST |
-| DREAMS BENEATH THE SKIN | 1 | `2.wav` | Twin Hum | `hold` | 4.5 s | 193 KB | OTHER SELF |
-| DREAMS BENEATH THE SKIN | 2 | `3.wav` | Music Box | `hold` | 6.2 s | 267 KB | SLEEPWALKING |
-| DREAMS BENEATH THE SKIN | 3 | `4.wav` | Night Water | `startstop` | 5.6 s | 241 KB | MOONWATER |
-| THE BLACK ALTAR | 0 | `1.wav` | Iron Kick | `oneshot` | 1.6 s | 68 KB | IRON TONGUE |
-| THE BLACK ALTAR | 1 | `2.wav` | Altar Chant | `oneshot` | 3.1 s | 133 KB | RITUAL STUTTER |
-| THE BLACK ALTAR | 2 | `3.wav` | Coffin Nails | `oneshot` | 3.0 s | 129 KB | FLESH MACHINE |
-| THE BLACK ALTAR | 3 | `4.wav` | Invocation Loop | `startstop` | 3.4 s | 147 KB | FINAL INVOCATION |
+| THE HOLLOW SAINT | 1 | `1.wav` | Vesper Toll | `oneshot` | 6.2 s | 267 KB | CATHEDRAL MOUTH |
+| THE HOLLOW SAINT | 2 | `2.wav` | Hollow Choir | `hold` | 4.5 s | 193 KB | THE CHOIR BELOW |
+| THE HOLLOW SAINT | 3 | `3.wav` | Rosary | `oneshot` | 3.9 s | 168 KB | CONFESSIONAL |
+| THE HOLLOW SAINT | 4 | `4.wav` | Ruin Drone | `startstop` | 6.0 s | 258 KB | SAINT IN RUINS |
+| DEAD FREQUENCY | 1 | `1.wav` | Tuning Sweep | `oneshot` | 4.7 s | 202 KB | POSSESSED RECEIVER |
+| DEAD FREQUENCY | 2 | `2.wav` | Séance Code | `oneshot` | 4.9 s | 211 KB | BROKEN TRANSMISSION |
+| DEAD FREQUENCY | 3 | `3.wav` | Demon Scream | `hold` | 4.2 s | 180 KB | DIGITAL EXORCISM |
+| DEAD FREQUENCY | 4 | `4.wav` | Dead Air | `startstop` | 5.7 s | 245 KB | THE SIGNAL DIES |
+| DREAMS BENEATH THE SKIN | 1 | `1.wav` | Velvet Breath | `oneshot` | 4.5 s | 193 KB | VELVET GHOST |
+| DREAMS BENEATH THE SKIN | 2 | `2.wav` | Twin Hum | `hold` | 4.5 s | 193 KB | OTHER SELF |
+| DREAMS BENEATH THE SKIN | 3 | `3.wav` | Music Box | `hold` | 6.2 s | 267 KB | SLEEPWALKING |
+| DREAMS BENEATH THE SKIN | 4 | `4.wav` | Night Water | `startstop` | 5.6 s | 241 KB | MOONWATER |
+| THE BLACK ALTAR | 1 | `1.wav` | Iron Kick | `oneshot` | 1.6 s | 68 KB | IRON TONGUE |
+| THE BLACK ALTAR | 2 | `2.wav` | Altar Chant | `oneshot` | 3.1 s | 133 KB | RITUAL STUTTER |
+| THE BLACK ALTAR | 3 | `3.wav` | Coffin Nails | `oneshot` | 3.0 s | 129 KB | FLESH MACHINE |
+| THE BLACK ALTAR | 4 | `4.wav` | Invocation Loop | `startstop` | 3.4 s | 147 KB | FINAL INVOCATION |
 
 | Pack | Total |
 |---|---|
