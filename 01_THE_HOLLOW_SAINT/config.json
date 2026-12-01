@@ -1,0 +1,193 @@
+{
+  "name": "NOLA DRIFT - THE HOLLOW SAINT",
+  "samples": [
+    {
+      "pos": 0,
+      "file": "1.wav",
+      "playmode": "oneshot"
+    },
+    {
+      "pos": 1,
+      "file": "2.wav",
+      "playmode": "hold"
+    },
+    {
+      "pos": 2,
+      "file": "3.wav",
+      "playmode": "oneshot"
+    },
+    {
+      "pos": 3,
+      "file": "4.wav",
+      "playmode": "startstop"
+    }
+  ],
+  "presets": [
+    {
+      "pos": 0,
+      "name": "CATHEDRAL MOUTH",
+      "comment": "Dark echo into a huge hall. Handle lengthens the room, shake floods the reverb.",
+      "list": [
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "HIGHPASS",
+          "cutoff": 0.08
+        },
+        {
+          "effect": "DELAY",
+          "time": 0.45,
+          "echo": 0.35,
+          "lowpass-cutoff": 0.4,
+          "highpass-cutoff": 0.15,
+          "wet-level": 0.25,
+          "dry-level": 1.0
+        },
+        {
+          "effect": "REVERB",
+          "time": 0.6,
+          "wet-level": 0.45,
+          "dry-level": 0.8,
+          "highpass-cutoff": 0.2
+        }
+      ],
+      "handle": {
+        "row": 3,
+        "param": "time",
+        "depth": 0.35
+      },
+      "shake": {
+        "row": 3,
+        "param": "wet-level",
+        "depth": 0.5
+      }
+    },
+    {
+      "pos": 1,
+      "name": "THE CHOIR BELOW",
+      "comment": "Octave-down ghost voice in a dark hall. Handle bends the choir up toward a fourth below, LFO drifts it like a tired choir.",
+      "list": [
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "HARMONY",
+          "pitch": 0.5,
+          "dry-level": 0.8
+        },
+        {
+          "effect": "LOWPASS",
+          "cutoff": 0.55
+        },
+        {
+          "effect": "REVERB",
+          "time": 0.75,
+          "wet-level": 0.5,
+          "dry-level": 0.7,
+          "highpass-cutoff": 0.2
+        }
+      ],
+      "handle": {
+        "row": 1,
+        "param": "pitch",
+        "depth": 0.25
+      },
+      "shake": {
+        "row": 3,
+        "param": "wet-level",
+        "depth": 0.45
+      },
+      "lfo": {
+        "row": 1,
+        "param": "pitch",
+        "depth": 0.01,
+        "shape": "sine",
+        "speed": 0.3,
+        "phase": 0
+      }
+    },
+    {
+      "pos": 2,
+      "name": "CONFESSIONAL",
+      "comment": "Voice behind a wooden screen. Handle opens the filter to reveal the voice, shake lets the grit through.",
+      "list": [
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "DIST",
+          "amount": 4.0,
+          "mix": 0.2
+        },
+        {
+          "effect": "LOWPASS",
+          "cutoff": 0.15
+        },
+        {
+          "effect": "REVERB",
+          "time": 0.25,
+          "wet-level": 0.2,
+          "dry-level": 0.9,
+          "spring-mix": 0.6,
+          "highpass-cutoff": 0.2
+        }
+      ],
+      "handle": {
+        "row": 2,
+        "param": "cutoff",
+        "depth": 0.7
+      },
+      "shake": {
+        "row": 1,
+        "param": "mix",
+        "depth": 0.6
+      }
+    },
+    {
+      "pos": 3,
+      "name": "SAINT IN RUINS",
+      "comment": "Wide ping-pong echoes decaying into a long dark tail. Handle raises feedback, shake throws the echoes forward.",
+      "list": [
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "DELAY",
+          "time": 0.8,
+          "echo": 0.4,
+          "lowpass-cutoff": 0.35,
+          "highpass-cutoff": 0.2,
+          "wet-level": 0.35,
+          "dry-level": 1.0,
+          "cross-feed": 0.6
+        },
+        {
+          "effect": "REVERB",
+          "time": 0.85,
+          "wet-level": 0.4,
+          "dry-level": 0.75,
+          "highpass-cutoff": 0.25
+        }
+      ],
+      "handle": {
+        "row": 1,
+        "param": "echo",
+        "depth": 0.4
+      },
+      "shake": {
+        "row": 1,
+        "param": "wet-level",
+        "depth": 0.6
+      },
+      "lfo": {
+        "row": 1,
+        "param": "cross-feed",
+        "depth": 0.2,
+        "shape": "sine",
+        "speed": 0.2,
+        "phase": 0
+      }
+    }
+  ]
+}

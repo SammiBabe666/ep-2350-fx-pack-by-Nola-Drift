@@ -1,0 +1,187 @@
+{
+  "name": "NOLA DRIFT - THE BLACK ALTAR",
+  "samples": [
+    {
+      "pos": 0,
+      "file": "1.wav",
+      "playmode": "oneshot"
+    },
+    {
+      "pos": 1,
+      "file": "2.wav",
+      "playmode": "oneshot"
+    },
+    {
+      "pos": 2,
+      "file": "3.wav",
+      "playmode": "oneshot"
+    },
+    {
+      "pos": 3,
+      "file": "4.wav",
+      "playmode": "startstop"
+    }
+  ],
+  "presets": [
+    {
+      "pos": 0,
+      "name": "IRON TONGUE",
+      "comment": "Thin, cutting, aggressive. Handle drives the distortion from bite to scream, shake slams the mix fully wet.",
+      "list": [
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "HIGHPASS",
+          "cutoff": 0.25
+        },
+        {
+          "effect": "DIST",
+          "amount": 6.0,
+          "mix": 0.6
+        },
+        {
+          "effect": "LOWPASS",
+          "cutoff": 0.75
+        }
+      ],
+      "handle": {
+        "row": 2,
+        "param": "amount",
+        "depth": 20.0
+      },
+      "shake": {
+        "row": 2,
+        "param": "mix",
+        "depth": 0.4
+      }
+    },
+    {
+      "pos": 1,
+      "name": "RITUAL STUTTER",
+      "comment": "Square LFO slams the lowpass open and shut for a chopped, gated voice. Handle speeds up the chop, shake adds grit.",
+      "list": [
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "LOWPASS",
+          "cutoff": 0.45
+        },
+        {
+          "effect": "DELAY",
+          "time": 0.18,
+          "echo": 0.3,
+          "lowpass-cutoff": 0.6,
+          "highpass-cutoff": 0.3,
+          "wet-level": 0.3,
+          "dry-level": 1.0
+        },
+        {
+          "effect": "DIST",
+          "amount": 3.0,
+          "mix": 0.0
+        }
+      ],
+      "handle": {
+        "target": "lfo",
+        "param": "speed",
+        "depth": 12.0
+      },
+      "shake": {
+        "row": 3,
+        "param": "mix",
+        "depth": 0.7
+      },
+      "lfo": {
+        "row": 1,
+        "param": "cutoff",
+        "depth": 0.5,
+        "shape": "square",
+        "speed": 4.0,
+        "phase": 0
+      }
+    },
+    {
+      "pos": 2,
+      "name": "FLESH MACHINE",
+      "comment": "Sub-audio ring mod becomes a mechanical throb, then metal. Handle raises the carrier, shake rips the filter open.",
+      "list": [
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "RING",
+          "frequency": 30.0,
+          "mix": 0.55
+        },
+        {
+          "effect": "LOWPASS",
+          "cutoff": 0.5
+        },
+        {
+          "effect": "HIGHPASS",
+          "cutoff": 0.1
+        }
+      ],
+      "handle": {
+        "row": 1,
+        "param": "frequency",
+        "depth": 600.0
+      },
+      "shake": {
+        "row": 2,
+        "param": "cutoff",
+        "depth": 0.45
+      },
+      "lfo": {
+        "row": 1,
+        "param": "frequency",
+        "depth": 40.0,
+        "shape": "sawtooth",
+        "speed": 2.0,
+        "phase": 0
+      }
+    },
+    {
+      "pos": 3,
+      "name": "FINAL INVOCATION",
+      "comment": "Saturated voice in a dark hall. Handle builds the distortion, shake floods the reverb for transitions and drops.",
+      "list": [
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "HIGHPASS",
+          "cutoff": 0.12
+        },
+        {
+          "effect": "DIST",
+          "amount": 5.0,
+          "mix": 0.45
+        },
+        {
+          "effect": "LOWPASS",
+          "cutoff": 0.65
+        },
+        {
+          "effect": "REVERB",
+          "time": 0.7,
+          "wet-level": 0.3,
+          "dry-level": 0.85,
+          "highpass-cutoff": 0.25
+        }
+      ],
+      "handle": {
+        "row": 2,
+        "param": "amount",
+        "depth": 18.0
+      },
+      "shake": {
+        "row": 4,
+        "param": "wet-level",
+        "depth": 0.6
+      }
+    }
+  ]
+}
