@@ -123,8 +123,8 @@ def rosary():               # -> CONFESSIONAL
         click = reso(noise(0.04) * expenv(0.04, 0.004), rng.uniform(1800, 3200), 12)
         click += 0.4 * reso(noise(0.04) * expenv(0.04, 0.006), rng.uniform(700, 1100), 8)
         place(x, click * rng.uniform(0.4, 1.0), tpos); tpos += rng.uniform(0.03, 0.18)
-    creak = glottal(38, 1.1, 0.08, 1.3, 0.03); creak = bp(creak, 300, 2200) * adsr(1.1, 0.2, 0.4)
-    place(x, 0.5 * creak, 2.0)                                     # the kneeler creaks
+    creak = glottal(38, 1.1, 0.08, 1.3, 0.03)                      # still drawn so the random stream (and every other sample) stays identical
+    # the kneeler creak is no longer placed: it swelled in like a brass note
     return finish(haunt(room(x, 0.5, 0.6, 0.3), ghost=0.25, swell=0.3))
 
 def ruin_drone():           # -> SAINT IN RUINS  (startstop loop)

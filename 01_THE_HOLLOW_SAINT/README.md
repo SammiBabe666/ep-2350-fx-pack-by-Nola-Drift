@@ -118,7 +118,7 @@ All are original, synthesized from scratch in D minor: mono, 16-bit, 22.05 kHz. 
 |---|---|---|---|---|---|---|
 | 1 | `samples/1.wav` | **Vesper Toll** | A low D cathedral bell with slow-beating partials. A second bell answers a semitone flat, like a reply from another tower. Opens with a reverse-reverb swell, has a screwed octave-down ghost underneath and a floor rumble. | 6.2 s | oneshot | Cathedral Mouth |
 | 2 | `samples/2.wav` | **Hollow Choir** | A D-minor choir on "aah" and "oh" with an octave-down bass voice, each part detuned three ways. Swells in while held, fades on release. Plays while you hold the grey button. | 4.5 s | hold | The Choir Below |
-| 3 | `samples/3.wav` | **Rosary** | Wooden rosary beads clicking through someone's fingers, then a kneeler creaking under their weight. Reverse swell in, ghost layer underneath. | 3.9 s | oneshot | Confessional |
+| 3 | `samples/3.wav` | **Rosary** | Wooden rosary beads clicking through someone's fingers. Reverse swell in, ghost layer underneath. | 3.9 s | oneshot | Confessional |
 | 4 | `samples/4.wav` | **Ruin Drone** | A broken pipe organ holding D minor across three octaves, with air hiss and a slow swell. Loops seamlessly: press once to start, press again to stop. | 6.0 s | startstop | Saint in Ruins |
 
 **Your own sounds:** replace any `samples/N.wav` with your own WAV (mono or stereo, up to 96 kHz, ~1 MB total), and change its `playmode` in `config.json` if needed. More Nola Drift base samples: [WitchHouseFXforep2350](https://github.com/SammiBabe666/WitchHouseFXforep2350).

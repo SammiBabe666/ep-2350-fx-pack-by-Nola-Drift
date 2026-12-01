@@ -68,7 +68,7 @@ The samples go through each preset's effects, so the same sound changes in every
 |---|---|---|---|---|---|
 | 1 | **Vesper Toll** | A low D cathedral bell with slow-beating partials. A second bell answers a semitone flat, like a reply from another tower. Opens with a reverse-reverb swell, has a screwed octave-down ghost underneath and a floor rumble. | 6.2 s | oneshot | Cathedral Mouth |
 | 2 | **Hollow Choir** | A D-minor choir on "aah" and "oh" with an octave-down bass voice, each part detuned three ways. Swells in while held, fades on release. Plays while you hold the grey button. | 4.5 s | hold | The Choir Below |
-| 3 | **Rosary** | Wooden rosary beads clicking through someone's fingers, then a kneeler creaking under their weight. Reverse swell in, ghost layer underneath. | 3.9 s | oneshot | Confessional |
+| 3 | **Rosary** | Wooden rosary beads clicking through someone's fingers. Reverse swell in, ghost layer underneath. | 3.9 s | oneshot | Confessional |
 | 4 | **Ruin Drone** | A broken pipe organ holding D minor across three octaves, with air hiss and a slow swell. Loops seamlessly: press once to start, press again to stop. | 6.0 s | startstop | Saint in Ruins |
 
 ### [Dead Frequency](02_DEAD_FREQUENCY/)
