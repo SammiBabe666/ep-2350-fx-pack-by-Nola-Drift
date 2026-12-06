@@ -21,7 +21,7 @@
     },
     {
       "effect": "REVERB",
-      "time": 0.6,
+      "time": 0.56,
       "wet-level": 0.45,
       "dry-level": 0.8,
       "highpass-cutoff": 0.2
@@ -30,7 +30,7 @@
   "handle": {
     "row": 3,
     "param": "time",
-    "depth": 0.35
+    "depth": 0.33
   },
   "shake": {
     "row": 3,

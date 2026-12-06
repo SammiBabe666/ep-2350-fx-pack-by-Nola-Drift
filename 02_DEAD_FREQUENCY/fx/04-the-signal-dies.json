@@ -13,7 +13,7 @@
     {
       "effect": "DELAY",
       "time": 0.5,
-      "echo": 0.5,
+      "echo": 0.38,
       "lowpass-cutoff": 0.45,
       "highpass-cutoff": 0.4,
       "wet-level": 0.4,
@@ -32,7 +32,7 @@
   "shake": {
     "row": 2,
     "param": "echo",
-    "depth": 0.4
+    "depth": 0.31
   },
   "lfo": {
     "row": 1,

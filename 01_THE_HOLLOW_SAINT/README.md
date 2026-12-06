@@ -33,7 +33,7 @@ Your voice steps into a vast stone nave. A dark, filtered echo sits just behind 
 | 0 | `SAMPLE` | (defaults) |
 | 1 | `HIGHPASS` | cutoff 0.08 |
 | 2 | `DELAY` | time 0.45, echo 0.35, lowpass-cutoff 0.4, highpass-cutoff 0.15, wet-level 0.25, dry-level 1 |
-| 3 | `REVERB` | time 0.6, wet-level 0.45, dry-level 0.8, highpass-cutoff 0.2 |
+| 3 | `REVERB` | time 0.56, wet-level 0.45, dry-level 0.8, highpass-cutoff 0.2 |
 
 </details>
 
@@ -97,7 +97,7 @@ Long ping-pong echoes bounce across the stereo field and decay into a long, dark
 | Row | Effect | Settings |
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
-| 1 | `DELAY` | time 0.8, echo 0.4, lowpass-cutoff 0.35, highpass-cutoff 0.2, wet-level 0.35, dry-level 1, cross-feed 0.6 |
+| 1 | `DELAY` | time 0.8, echo 0.32, lowpass-cutoff 0.35, highpass-cutoff 0.2, wet-level 0.35, dry-level 1, cross-feed 0.11 |
 | 2 | `REVERB` | time 0.85, wet-level 0.4, dry-level 0.75, highpass-cutoff 0.25 |
 
 </details>

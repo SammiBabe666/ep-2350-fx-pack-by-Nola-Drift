@@ -53,7 +53,7 @@ A second you, slightly detuned and spread across the stereo field by ping-pong e
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
 | 1 | `HARMONY` | pitch 1, dry-level 0.85 |
-| 2 | `DELAY` | time 0.35, echo 0.3, lowpass-cutoff 0.5, highpass-cutoff 0.2, wet-level 0.3, dry-level 1, cross-feed 0.8 |
+| 2 | `DELAY` | time 0.35, echo 0.26, lowpass-cutoff 0.5, highpass-cutoff 0.2, wet-level 0.3, dry-level 1, cross-feed 0.15 |
 
 </details>
 
@@ -94,7 +94,7 @@ Wide, drifting echoes melt into a soft hall: smooth, evolving and moonlit.
 | Row | Effect | Settings |
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
-| 1 | `DELAY` | time 0.6, echo 0.5, lowpass-cutoff 0.45, highpass-cutoff 0.2, wet-level 0.35, dry-level 1, cross-feed 0.7 |
+| 1 | `DELAY` | time 0.6, echo 0.5, lowpass-cutoff 0.45, highpass-cutoff 0.2, wet-level 0.35, dry-level 1, cross-feed 0.23 |
 | 2 | `REVERB` | time 0.8, wet-level 0.35, dry-level 0.8, highpass-cutoff 0.2 |
 
 </details>

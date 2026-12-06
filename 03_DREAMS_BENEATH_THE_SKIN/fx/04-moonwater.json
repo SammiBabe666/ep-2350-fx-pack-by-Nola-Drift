@@ -14,7 +14,7 @@
       "highpass-cutoff": 0.2,
       "wet-level": 0.35,
       "dry-level": 1.0,
-      "cross-feed": 0.7
+      "cross-feed": 0.23
     },
     {
       "effect": "REVERB",
@@ -37,7 +37,7 @@
   "lfo": {
     "row": 1,
     "param": "cross-feed",
-    "depth": 0.2,
+    "depth": 0.06,
     "shape": "sine",
     "speed": 0.1,
     "phase": 0

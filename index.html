@@ -268,7 +268,7 @@ config.json
 <div class="chain"><span class="chip">sample</span><span class="arr">→</span><span class="chip">highpass</span><span class="arr">→</span><span class="chip">delay</span><span class="arr">→</span><span class="chip">reverb</span></div>
 <dl>
 <dt>at rest</dt><dd>Dark echo into a big stone hall, words still clear.</dd>
-<dt>handle</dt><dd>The church grows into a cathedral, tail gets longer.<code>reverb time 0.6 → 0.95</code></dd>
+<dt>handle</dt><dd>The church grows into a cathedral, tail gets longer.<code>reverb time 0.56 → 0.89</code></dd>
 <dt>shake</dt><dd>Reverb floods in.<code>reverb wet-level 0.45 → 0.95</code></dd>
 <dt>lfo</dt><dd class='mute'>none. handle and shake carry the movement.</dd>
 <dt>use it for</dt><dd>incantations, spoken intros, a single held note at the end of a phrase.</dd>
@@ -278,7 +278,7 @@ config.json
 <div class="sinfo"><div class="sname"><span class="btn white"></span>sample 1 · <b>vesper toll</b><span class="mode">oneshot · 6.2 s</span></div>
 <div class="sdesc">A low D cathedral bell with slow-beating partials. A second bell answers a semitone flat, like a reply from another tower. Opens with a reverse-reverb swell, has a screwed octave-down ghost underneath and a floor rumble.</div><div class="bar"><i></i></div><div class="spec">6.20 s · wav · 22.05 khz · 16‑bit · mono · 267 kb <a href="01_THE_HOLLOW_SAINT/samples/1.wav?v=970f8fef" download="the-hollow-saint-1-vesper-toll.wav">download ↓</a></div></div>
 </div>
-<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>highpass</td><td>cutoff 0.08</td></tr><tr><td class='k'>2</td><td>delay</td><td>time 0.45, echo 0.35, lowpass-cutoff 0.4, highpass-cutoff 0.15, wet-level 0.25, dry-level 1</td></tr><tr><td class='k'>3</td><td>reverb</td><td>time 0.6, wet-level 0.45, dry-level 0.8, highpass-cutoff 0.2</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 0</code> · samples run through this chain · <a href="01_THE_HOLLOW_SAINT/fx/01-cathedral-mouth.json" download="the-hollow-saint-01-cathedral-mouth.json">this fx as json ↓</a></p></details>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>highpass</td><td>cutoff 0.08</td></tr><tr><td class='k'>2</td><td>delay</td><td>time 0.45, echo 0.35, lowpass-cutoff 0.4, highpass-cutoff 0.15, wet-level 0.25, dry-level 1</td></tr><tr><td class='k'>3</td><td>reverb</td><td>time 0.56, wet-level 0.45, dry-level 0.8, highpass-cutoff 0.2</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 0</code> · samples run through this chain · <a href="01_THE_HOLLOW_SAINT/fx/01-cathedral-mouth.json" download="the-hollow-saint-01-cathedral-mouth.json">this fx as json ↓</a></p></details>
 </article><article class="preset" id="pack-01-2">
 <header><div class="slot"><span class="btn orange"></span>2</div><h3>the choir below</h3></header>
 <p class="desc">A second voice sings an octave beneath you, like a choir buried under the floor. A slow drift keeps it from sounding like a pitch shifter, and a dark hall glues both voices together.</p>
@@ -319,9 +319,9 @@ config.json
 <div class="chain"><span class="chip">sample</span><span class="arr">→</span><span class="chip">delay</span><span class="arr">→</span><span class="chip">reverb</span></div>
 <dl>
 <dt>at rest</dt><dd>Ping-pong echoes into a long dark tail.</dd>
-<dt>handle</dt><dd>Echoes repeat longer and longer.<code>delay echo 0.4 → 0.8</code></dd>
+<dt>handle</dt><dd>Echoes repeat longer and longer.<code>delay echo 0.32 → 0.64</code></dd>
 <dt>shake</dt><dd>Echo cascade.<code>delay wet-level 0.35 → 0.95</code></dd>
-<dt>lfo</dt><dd>Slow swell in stereo width.<code>sine · speed 0.2 · delay cross-feed ±0.2</code></dd>
+<dt>lfo</dt><dd>Slow swell in stereo width.<code>sine · speed 0.2 · delay cross-feed ±0.03</code></dd>
 <dt>use it for</dt><dd>cinematic interludes, final words of a track, single shouted words left to decay.</dd>
 </dl>
 <div class="sound">
@@ -329,7 +329,7 @@ config.json
 <div class="sinfo"><div class="sname"><span class="btn white"></span>sample 4 · <b>ruin drone</b><span class="mode">startstop · 6.0 s</span></div>
 <div class="sdesc">A broken pipe organ holding D minor across three octaves, with air hiss and a slow swell. Loops seamlessly: press once to start, press again to stop.</div><div class="bar"><i></i></div><div class="spec">6.00 s · wav · 22.05 khz · 16‑bit · mono · 258 kb <a href="01_THE_HOLLOW_SAINT/samples/4.wav?v=2baa7004" download="the-hollow-saint-4-ruin-drone.wav">download ↓</a></div></div>
 </div>
-<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>delay</td><td>time 0.8, echo 0.4, lowpass-cutoff 0.35, highpass-cutoff 0.2, wet-level 0.35, dry-level 1, cross-feed 0.6</td></tr><tr><td class='k'>2</td><td>reverb</td><td>time 0.85, wet-level 0.4, dry-level 0.75, highpass-cutoff 0.25</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 3</code> · samples run through this chain · <a href="01_THE_HOLLOW_SAINT/fx/04-saint-in-ruins.json" download="the-hollow-saint-04-saint-in-ruins.json">this fx as json ↓</a></p></details>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>delay</td><td>time 0.8, echo 0.32, lowpass-cutoff 0.35, highpass-cutoff 0.2, wet-level 0.35, dry-level 1, cross-feed 0.11</td></tr><tr><td class='k'>2</td><td>reverb</td><td>time 0.85, wet-level 0.4, dry-level 0.75, highpass-cutoff 0.25</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 3</code> · samples run through this chain · <a href="01_THE_HOLLOW_SAINT/fx/04-saint-in-ruins.json" download="the-hollow-saint-04-saint-in-ruins.json">this fx as json ↓</a></p></details>
 </article></div>
 </section><section class="pack" id="pack-02">
 <div class="phead"><div class="pglyph big">◎</div><div><div class="eyebrow">pack 02 · industrial / analog horror</div><h2>dead frequency</h2>
@@ -361,7 +361,7 @@ config.json
 <dl>
 <dt>at rest</dt><dd>Frequency-shifted, never in tune, with slapback.</dd>
 <dt>handle</dt><dd>Shift detunes toward a robotic shriek.<code>ssb frequency 120 → 1020</code></dd>
-<dt>shake</dt><dd>Burst of echo repeats.<code>delay echo 0.45 → 0.85</code></dd>
+<dt>shake</dt><dd>Burst of echo repeats.<code>delay echo 0.37 → 0.69</code></dd>
 <dt>lfo</dt><dd>Random wobble on the shift.<code>random · speed 3 · ssb frequency ±60</code></dd>
 <dt>use it for</dt><dd>robotic spoken word, haunted announcements, glitchy transitions.</dd>
 </dl>
@@ -370,7 +370,7 @@ config.json
 <div class="sinfo"><div class="sname"><span class="btn white"></span>sample 2 · <b>séance code</b><span class="mode">oneshot · 4.9 s</span></div>
 <div class="sdesc">Detuned bell tones tapping out &quot;N-O-L-A&quot; in Morse code over a faint, moaning choir and radio hiss. Reverse swell in.</div><div class="bar"><i></i></div><div class="spec">4.90 s · wav · 22.05 khz · 16‑bit · mono · 211 kb <a href="02_DEAD_FREQUENCY/samples/2.wav?v=f641140a" download="dead-frequency-2-s-ance-code.wav">download ↓</a></div></div>
 </div>
-<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>highpass</td><td>cutoff 0.2</td></tr><tr><td class='k'>2</td><td>ssb</td><td>frequency 120</td></tr><tr><td class='k'>3</td><td>delay</td><td>time 0.22, echo 0.45, lowpass-cutoff 0.5, highpass-cutoff 0.3, wet-level 0.3, dry-level 1</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 1</code> · samples run through this chain · <a href="02_DEAD_FREQUENCY/fx/02-broken-transmission.json" download="dead-frequency-02-broken-transmission.json">this fx as json ↓</a></p></details>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>highpass</td><td>cutoff 0.2</td></tr><tr><td class='k'>2</td><td>ssb</td><td>frequency 120</td></tr><tr><td class='k'>3</td><td>delay</td><td>time 0.22, echo 0.37, lowpass-cutoff 0.5, highpass-cutoff 0.3, wet-level 0.3, dry-level 1</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 1</code> · samples run through this chain · <a href="02_DEAD_FREQUENCY/fx/02-broken-transmission.json" download="dead-frequency-02-broken-transmission.json">this fx as json ↓</a></p></details>
 </article><article class="preset" id="pack-02-3">
 <header><div class="slot"><span class="btn orange"></span>3</div><h3>digital exorcism</h3></header>
 <p class="desc">Ring modulation turns the voice into a growling, mechanical demon, then distortion roughens it further.</p>
@@ -395,7 +395,7 @@ config.json
 <dl>
 <dt>at rest</dt><dd>Thin, faraway voice drifting in dark echoes.</dd>
 <dt>handle</dt><dd>Body returns to the voice.<code>highpass cutoff 0.65 → 0.05</code></dd>
-<dt>shake</dt><dd>Echoes intensify.<code>delay echo 0.5 → 0.9</code></dd>
+<dt>shake</dt><dd>Echoes intensify.<code>delay echo 0.38 → 0.69</code></dd>
 <dt>lfo</dt><dd>Very slow fade in and out of the signal.<code>sine · speed 0.2 · highpass cutoff ±0.05</code></dd>
 <dt>use it for</dt><dd>outros, transitions, distant voices in ambient tracks.</dd>
 </dl>
@@ -404,7 +404,7 @@ config.json
 <div class="sinfo"><div class="sname"><span class="btn white"></span>sample 4 · <b>dead air</b><span class="mode">startstop · 5.7 s</span></div>
 <div class="sdesc">An abandoned frequency: mains hum, static, a descending interval signal and a ghost choir rising and falling. Loops seamlessly: press once to start, again to stop.</div><div class="bar"><i></i></div><div class="spec">5.70 s · wav · 22.05 khz · 16‑bit · mono · 246 kb <a href="02_DEAD_FREQUENCY/samples/4.wav?v=24a29ee9" download="dead-frequency-4-dead-air.wav">download ↓</a></div></div>
 </div>
-<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>highpass</td><td>cutoff 0.65</td></tr><tr><td class='k'>2</td><td>delay</td><td>time 0.5, echo 0.5, lowpass-cutoff 0.45, highpass-cutoff 0.4, wet-level 0.4, dry-level 0.9</td></tr><tr><td class='k'>3</td><td>lowpass</td><td>cutoff 0.7</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 3</code> · samples run through this chain · <a href="02_DEAD_FREQUENCY/fx/04-the-signal-dies.json" download="dead-frequency-04-the-signal-dies.json">this fx as json ↓</a></p></details>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>highpass</td><td>cutoff 0.65</td></tr><tr><td class='k'>2</td><td>delay</td><td>time 0.5, echo 0.38, lowpass-cutoff 0.45, highpass-cutoff 0.4, wet-level 0.4, dry-level 0.9</td></tr><tr><td class='k'>3</td><td>lowpass</td><td>cutoff 0.7</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 3</code> · samples run through this chain · <a href="02_DEAD_FREQUENCY/fx/04-the-signal-dies.json" download="dead-frequency-04-the-signal-dies.json">this fx as json ↓</a></p></details>
 </article></div>
 </section><section class="pack" id="pack-03">
 <div class="phead"><div class="pglyph big">☾</div><div><div class="eyebrow">pack 03 · ethereal / emotional</div><h2>dreams beneath the skin</h2>
@@ -436,7 +436,7 @@ config.json
 <dl>
 <dt>at rest</dt><dd>A slightly detuned double of you, echoing left and right.</dd>
 <dt>handle</dt><dd>Double rises from unison to a fifth above.<code>harmony pitch 1 → 1.5</code></dd>
-<dt>shake</dt><dd>Echoes run on.<code>delay echo 0.3 → 0.75</code></dd>
+<dt>shake</dt><dd>Echoes run on.<code>delay echo 0.26 → 0.65</code></dd>
 <dt>lfo</dt><dd>Tiny drift on the double&#x27;s pitch.<code>sine · speed 0.4 · harmony pitch ±0.006</code></dd>
 <dt>use it for</dt><dd>sustained vowels, sung lines, hummed melodies.</dd>
 </dl>
@@ -445,7 +445,7 @@ config.json
 <div class="sinfo"><div class="sname"><span class="btn white"></span>sample 2 · <b>twin hum</b><span class="mode">hold · 4.5 s</span></div>
 <div class="sdesc">Two closed-mouth hums a minor third apart, D and F, gently wavering. Plays while held.</div><div class="bar"><i></i></div><div class="spec">4.50 s · wav · 22.05 khz · 16‑bit · mono · 194 kb <a href="03_DREAMS_BENEATH_THE_SKIN/samples/2.wav?v=f321e362" download="dreams-beneath-the-skin-2-twin-hum.wav">download ↓</a></div></div>
 </div>
-<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>harmony</td><td>pitch 1, dry-level 0.85</td></tr><tr><td class='k'>2</td><td>delay</td><td>time 0.35, echo 0.3, lowpass-cutoff 0.5, highpass-cutoff 0.2, wet-level 0.3, dry-level 1, cross-feed 0.8</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 1</code> · samples run through this chain · <a href="03_DREAMS_BENEATH_THE_SKIN/fx/02-other-self.json" download="dreams-beneath-the-skin-02-other-self.json">this fx as json ↓</a></p></details>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>harmony</td><td>pitch 1, dry-level 0.85</td></tr><tr><td class='k'>2</td><td>delay</td><td>time 0.35, echo 0.26, lowpass-cutoff 0.5, highpass-cutoff 0.2, wet-level 0.3, dry-level 1, cross-feed 0.15</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 1</code> · samples run through this chain · <a href="03_DREAMS_BENEATH_THE_SKIN/fx/02-other-self.json" download="dreams-beneath-the-skin-02-other-self.json">this fx as json ↓</a></p></details>
 </article><article class="preset" id="pack-03-3">
 <header><div class="slot"><span class="btn orange"></span>3</div><h3>sleepwalking</h3></header>
 <p class="desc">This preset is about the samples. They play at half speed and an octave down with a slow tape warble, like a memory replaying wrong. The mic gets a soft filter and reverb.</p>
@@ -471,7 +471,7 @@ config.json
 <dt>at rest</dt><dd>Wide drifting echoes into a soft hall.</dd>
 <dt>handle</dt><dd>Echo time stretches, pitch smears.<code>delay time 0.6 → 1</code></dd>
 <dt>shake</dt><dd>Huge wash.<code>reverb wet-level 0.35 → 0.9</code></dd>
-<dt>lfo</dt><dd>Slow swell in stereo width.<code>sine · speed 0.1 · delay cross-feed ±0.2</code></dd>
+<dt>lfo</dt><dd>Slow swell in stereo width.<code>sine · speed 0.1 · delay cross-feed ±0.06</code></dd>
 <dt>use it for</dt><dd>ambient beds, long vowels, background textures under a track.</dd>
 </dl>
 <div class="sound">
@@ -479,7 +479,7 @@ config.json
 <div class="sinfo"><div class="sname"><span class="btn white"></span>sample 4 · <b>night water</b><span class="mode">startstop · 5.6 s</span></div>
 <div class="sdesc">A glassy D-minor pad with water drips in a dark room. Loops seamlessly: press once to start, again to stop.</div><div class="bar"><i></i></div><div class="spec">5.60 s · wav · 22.05 khz · 16‑bit · mono · 241 kb <a href="03_DREAMS_BENEATH_THE_SKIN/samples/4.wav?v=f1bf9077" download="dreams-beneath-the-skin-4-night-water.wav">download ↓</a></div></div>
 </div>
-<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>delay</td><td>time 0.6, echo 0.5, lowpass-cutoff 0.45, highpass-cutoff 0.2, wet-level 0.35, dry-level 1, cross-feed 0.7</td></tr><tr><td class='k'>2</td><td>reverb</td><td>time 0.8, wet-level 0.35, dry-level 0.8, highpass-cutoff 0.2</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 3</code> · samples run through this chain · <a href="03_DREAMS_BENEATH_THE_SKIN/fx/04-moonwater.json" download="dreams-beneath-the-skin-04-moonwater.json">this fx as json ↓</a></p></details>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>delay</td><td>time 0.6, echo 0.5, lowpass-cutoff 0.45, highpass-cutoff 0.2, wet-level 0.35, dry-level 1, cross-feed 0.23</td></tr><tr><td class='k'>2</td><td>reverb</td><td>time 0.8, wet-level 0.35, dry-level 0.8, highpass-cutoff 0.2</td></tr></table><p class="mute" style="margin-top:8px">preset <code>pos 3</code> · samples run through this chain · <a href="03_DREAMS_BENEATH_THE_SKIN/fx/04-moonwater.json" download="dreams-beneath-the-skin-04-moonwater.json">this fx as json ↓</a></p></details>
 </article></div>
 </section><section class="pack" id="pack-04">
 <div class="phead"><div class="pglyph big">▲</div><div><div class="eyebrow">pack 04 · live / gothic club</div><h2>the black altar</h2>

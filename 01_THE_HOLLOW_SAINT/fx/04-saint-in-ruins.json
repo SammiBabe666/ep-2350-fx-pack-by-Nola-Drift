@@ -9,12 +9,12 @@
     {
       "effect": "DELAY",
       "time": 0.8,
-      "echo": 0.4,
+      "echo": 0.32,
       "lowpass-cutoff": 0.35,
       "highpass-cutoff": 0.2,
       "wet-level": 0.35,
       "dry-level": 1.0,
-      "cross-feed": 0.6
+      "cross-feed": 0.11
     },
     {
       "effect": "REVERB",
@@ -27,7 +27,7 @@
   "handle": {
     "row": 1,
     "param": "echo",
-    "depth": 0.4
+    "depth": 0.32
   },
   "shake": {
     "row": 1,
@@ -37,7 +37,7 @@
   "lfo": {
     "row": 1,
     "param": "cross-feed",
-    "depth": 0.2,
+    "depth": 0.03,
     "shape": "sine",
     "speed": 0.2,
     "phase": 0

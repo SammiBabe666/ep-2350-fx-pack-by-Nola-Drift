@@ -55,7 +55,7 @@ The voice is frequency-shifted so it never sits in tune: metallic, alien, uneasy
 | 0 | `SAMPLE` | (defaults) |
 | 1 | `HIGHPASS` | cutoff 0.2 |
 | 2 | `SSB` | frequency 120 |
-| 3 | `DELAY` | time 0.22, echo 0.45, lowpass-cutoff 0.5, highpass-cutoff 0.3, wet-level 0.3, dry-level 1 |
+| 3 | `DELAY` | time 0.22, echo 0.37, lowpass-cutoff 0.5, highpass-cutoff 0.3, wet-level 0.3, dry-level 1 |
 
 </details>
 
@@ -98,7 +98,7 @@ A thin, faraway transmission: everything below the mid-range is cut away and the
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
 | 1 | `HIGHPASS` | cutoff 0.65 |
-| 2 | `DELAY` | time 0.5, echo 0.5, lowpass-cutoff 0.45, highpass-cutoff 0.4, wet-level 0.4, dry-level 0.9 |
+| 2 | `DELAY` | time 0.5, echo 0.38, lowpass-cutoff 0.45, highpass-cutoff 0.4, wet-level 0.4, dry-level 0.9 |
 | 3 | `LOWPASS` | cutoff 0.7 |
 
 </details>
