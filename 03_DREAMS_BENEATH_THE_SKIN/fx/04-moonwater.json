@@ -14,12 +14,12 @@
       "highpass-cutoff": 0.2,
       "wet-level": 0.35,
       "dry-level": 1.0,
-      "cross-feed": 0.23
+      "cross-feed": 0.19
     },
     {
       "effect": "REVERB",
-      "time": 0.8,
-      "wet-level": 0.35,
+      "time": 0.75,
+      "wet-level": 0.23,
       "dry-level": 0.8,
       "highpass-cutoff": 0.2
     }
@@ -32,12 +32,12 @@
   "shake": {
     "row": 2,
     "param": "wet-level",
-    "depth": 0.55
+    "depth": 0.36
   },
   "lfo": {
     "row": 1,
     "param": "cross-feed",
-    "depth": 0.06,
+    "depth": 0.05,
     "shape": "sine",
     "speed": 0.1,
     "phase": 0

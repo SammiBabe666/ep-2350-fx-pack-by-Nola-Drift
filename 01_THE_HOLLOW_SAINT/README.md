@@ -20,8 +20,8 @@ Four effects (orange button) and four original sounds (white button), one made f
 
 Your voice steps into a vast stone nave. A dark, filtered echo sits just behind the words, then a huge hall swallows them. Enough dry signal stays on top that every word is still clear.
 
-- **Handle:** REVERB time goes from 0.6 to 0.95. The church grows into a cathedral, tail gets longer.
-- **Shake:** REVERB wet-level goes from 0.45 to 0.95. Reverb floods in.
+- **Handle:** REVERB time goes from 0.47 to 0.74. The church grows into a cathedral, tail gets longer.
+- **Shake:** REVERB wet-level goes from 0.28 to 0.59. Reverb floods in.
 - **No LFO.** The handle and shake carry the movement.
 - **Use it for:** incantations, spoken intros, a single held note at the end of a phrase.
 - **Its sound:** sample 1, *Vesper Toll*.
@@ -33,7 +33,7 @@ Your voice steps into a vast stone nave. A dark, filtered echo sits just behind 
 | 0 | `SAMPLE` | (defaults) |
 | 1 | `HIGHPASS` | cutoff 0.08 |
 | 2 | `DELAY` | time 0.45, echo 0.35, lowpass-cutoff 0.4, highpass-cutoff 0.15, wet-level 0.25, dry-level 1 |
-| 3 | `REVERB` | time 0.56, wet-level 0.45, dry-level 0.8, highpass-cutoff 0.2 |
+| 3 | `REVERB` | time 0.47, wet-level 0.28, dry-level 0.8, highpass-cutoff 0.2 |
 
 </details>
 
@@ -43,7 +43,7 @@ Your voice steps into a vast stone nave. A dark, filtered echo sits just behind 
 A second voice sings an octave beneath you, like a choir buried under the floor. A slow drift keeps it from sounding like a pitch shifter, and a dark hall glues both voices together.
 
 - **Handle:** HARMONY pitch goes from 0.51 to 0.75. The under-voice glides up toward a fourth below.
-- **Shake:** REVERB wet-level goes from 0.5 to 0.95. The hall floods.
+- **Shake:** REVERB wet-level goes from 0.31 to 0.59. The hall floods.
 - **LFO:** sine (speed 0.3) moves HARMONY pitch ±0.01. Slow drift on the choir pitch, like a tired choir.
 - **Use it for:** sustained vowels, slow sung melodies, hummed drones.
 - **Its sound:** sample 2, *Hollow Choir*.
@@ -55,7 +55,7 @@ A second voice sings an octave beneath you, like a choir buried under the floor.
 | 0 | `SAMPLE` | (defaults) |
 | 1 | `HARMONY` | pitch 0.51, dry-level 0.8 |
 | 2 | `LOWPASS` | cutoff 0.55 |
-| 3 | `REVERB` | time 0.75, wet-level 0.5, dry-level 0.7, highpass-cutoff 0.2 |
+| 3 | `REVERB` | time 0.75, wet-level 0.31, dry-level 0.7, highpass-cutoff 0.2 |
 
 </details>
 
@@ -86,7 +86,7 @@ Whispering through the wooden screen. The voice starts muffled and close, with a
 
 Long ping-pong echoes bounce across the stereo field and decay into a long, dark reverb tail. Cinematic and slow.
 
-- **Handle:** DELAY echo goes from 0.4 to 0.8. Echoes repeat longer and longer.
+- **Handle:** DELAY echo goes from 0.3 to 0.6. Echoes repeat longer and longer.
 - **Shake:** DELAY wet-level goes from 0.35 to 0.95. Echo cascade.
 - **LFO:** sine (speed 0.2) moves DELAY cross-feed ±0.2. Slow swell in stereo width.
 - **Use it for:** cinematic interludes, final words of a track, single shouted words left to decay.
@@ -97,8 +97,8 @@ Long ping-pong echoes bounce across the stereo field and decay into a long, dark
 | Row | Effect | Settings |
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
-| 1 | `DELAY` | time 0.8, echo 0.32, lowpass-cutoff 0.35, highpass-cutoff 0.2, wet-level 0.35, dry-level 1, cross-feed 0.11 |
-| 2 | `REVERB` | time 0.85, wet-level 0.4, dry-level 0.75, highpass-cutoff 0.25 |
+| 1 | `DELAY` | time 0.8, echo 0.30, lowpass-cutoff 0.35, highpass-cutoff 0.2, wet-level 0.35, dry-level 1, cross-feed 0.11 |
+| 2 | `REVERB` | time 0.75, wet-level 0.4, dry-level 0.75, highpass-cutoff 0.25 |
 
 </details>
 

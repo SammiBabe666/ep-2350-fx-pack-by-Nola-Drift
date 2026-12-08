@@ -35,7 +35,7 @@ Then check the controls:
 
 | Preset | Watch for | Fix in config.json |
 |---|---|---|
-| Saint in Ruins | Echoes building too long at full handle (feedback reaches 0.8) | handle `depth` 0.4 → 0.3 |
+| Saint in Ruins | Echoes building too long at full handle (feedback reaches 0.6) | handle `depth` 0.4 → 0.3 |
 | Moonwater | Pitch smear when moving the handle (delay time change) | intended; slow the handle, or lower handle `depth` |
 | Possessed Receiver | Harsh when shaken while shouting | shake `depth` 14 → 8 |
 | Digital Exorcism | Shrill at full handle (carrier ~1470 Hz) | handle `depth` 1400 → 900 |

@@ -43,7 +43,7 @@ Your voice is buried inside an overdriven, nearly untuned radio. Dark, crushed a
 The voice is frequency-shifted so it never sits in tune: metallic, alien, uneasy. A short slapback echo makes it sound like a bad satellite link.
 
 - **Handle:** SSB frequency goes from 120 to 1020. Shift detunes toward a robotic shriek.
-- **Shake:** DELAY echo goes from 0.45 to 0.85. Burst of echo repeats.
+- **Shake:** DELAY echo goes from 0.32 to 0.59. Burst of echo repeats.
 - **LFO:** random (speed 3) moves SSB frequency ±60. Random wobble on the shift.
 - **Use it for:** robotic spoken word, haunted announcements, glitchy transitions.
 - **Its sound:** sample 2, *Séance Code*.
@@ -55,7 +55,7 @@ The voice is frequency-shifted so it never sits in tune: metallic, alien, uneasy
 | 0 | `SAMPLE` | (defaults) |
 | 1 | `HIGHPASS` | cutoff 0.2 |
 | 2 | `SSB` | frequency 120 |
-| 3 | `DELAY` | time 0.22, echo 0.37, lowpass-cutoff 0.5, highpass-cutoff 0.3, wet-level 0.3, dry-level 1 |
+| 3 | `DELAY` | time 0.22, echo 0.32, lowpass-cutoff 0.5, highpass-cutoff 0.3, wet-level 0.3, dry-level 1 |
 
 </details>
 
@@ -87,7 +87,7 @@ Ring modulation turns the voice into a growling, mechanical demon, then distorti
 A thin, faraway transmission: everything below the mid-range is cut away and the voice drifts in dark echoes, like the last broadcast before the station goes silent.
 
 - **Handle:** HIGHPASS cutoff goes from 0.65 to 0.05. Body returns to the voice.
-- **Shake:** DELAY echo goes from 0.5 to 0.9. Echoes intensify.
+- **Shake:** DELAY echo goes from 0.33 to 0.59. Echoes intensify.
 - **LFO:** sine (speed 0.2) moves HIGHPASS cutoff ±0.05. Very slow fade in and out of the signal.
 - **Use it for:** outros, transitions, distant voices in ambient tracks.
 - **Its sound:** sample 4, *Dead Air*.
@@ -98,7 +98,7 @@ A thin, faraway transmission: everything below the mid-range is cut away and the
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
 | 1 | `HIGHPASS` | cutoff 0.65 |
-| 2 | `DELAY` | time 0.5, echo 0.38, lowpass-cutoff 0.45, highpass-cutoff 0.4, wet-level 0.4, dry-level 0.9 |
+| 2 | `DELAY` | time 0.5, echo 0.33, lowpass-cutoff 0.45, highpass-cutoff 0.4, wet-level 0.4, dry-level 0.9 |
 | 3 | `LOWPASS` | cutoff 0.7 |
 
 </details>

@@ -21,7 +21,7 @@ Four effects (orange button) and four original sounds (white button), one made f
 Warm and close, like someone whispering beside you in the dark. Top end is softened and a gentle room surrounds the voice. A slow LFO makes the tone breathe.
 
 - **Handle:** LOWPASS cutoff goes from 0.25 to 0.85. Filter opens from velvet-dark to clear.
-- **Shake:** REVERB wet-level goes from 0.35 to 0.85. Reverb blooms.
+- **Shake:** REVERB wet-level goes from 0.24 to 0.59. Reverb blooms.
 - **LFO:** sine (speed 0.15) moves LOWPASS cutoff ±0.04. Slow breathing on the filter.
 - **Use it for:** whispers, breaths, intimate spoken word.
 - **Its sound:** sample 1, *Velvet Breath*.
@@ -32,7 +32,7 @@ Warm and close, like someone whispering beside you in the dark. Top end is softe
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
 | 1 | `LOWPASS` | cutoff 0.25 |
-| 2 | `REVERB` | time 0.55, wet-level 0.35, dry-level 0.85, highpass-cutoff 0.15 |
+| 2 | `REVERB` | time 0.55, wet-level 0.24, dry-level 0.85, highpass-cutoff 0.15 |
 
 </details>
 
@@ -42,7 +42,7 @@ Warm and close, like someone whispering beside you in the dark. Top end is softe
 A second you, slightly detuned and spread across the stereo field by ping-pong echoes. It feels like singing alongside your own reflection.
 
 - **Handle:** HARMONY pitch goes from 1 to 1.5. Double rises from unison to a fifth above.
-- **Shake:** DELAY echo goes from 0.3 to 0.75. Echoes run on.
+- **Shake:** DELAY echo goes from 0.24 to 0.60. Echoes run on.
 - **LFO:** sine (speed 0.4) moves HARMONY pitch ±0.006. Tiny drift on the double's pitch.
 - **Use it for:** sustained vowels, sung lines, hummed melodies.
 - **Its sound:** sample 2, *Twin Hum*.
@@ -53,7 +53,7 @@ A second you, slightly detuned and spread across the stereo field by ping-pong e
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
 | 1 | `HARMONY` | pitch 1, dry-level 0.85 |
-| 2 | `DELAY` | time 0.35, echo 0.26, lowpass-cutoff 0.5, highpass-cutoff 0.2, wet-level 0.3, dry-level 1, cross-feed 0.15 |
+| 2 | `DELAY` | time 0.35, echo 0.24, lowpass-cutoff 0.5, highpass-cutoff 0.2, wet-level 0.3, dry-level 1, cross-feed 0.15 |
 
 </details>
 
@@ -63,7 +63,7 @@ A second you, slightly detuned and spread across the stereo field by ping-pong e
 This preset is about the samples. They play at half speed and an octave down with a slow tape warble, like a memory replaying wrong. The mic gets a soft filter and reverb.
 
 - **Handle:** SAMPLE pitch goes from -12 to 0. Sample pitch bends back up to normal.
-- **Shake:** REVERB wet-level goes from 0.4 to 0.9. Reverb wash.
+- **Shake:** REVERB wet-level goes from 0.26 to 0.59. Reverb wash.
 - **LFO:** sine (speed 0.25) moves SAMPLE pitch ±0.3. Tape warble on the sample pitch.
 - **Use it for:** playing the samples, especially the music box; dreamy transitions.
 - **Its sound:** sample 3, *Music Box*.
@@ -74,7 +74,7 @@ This preset is about the samples. They play at half speed and an octave down wit
 |---|---|---|
 | 0 | `SAMPLE` | speed 0.5, pitch -12, level 0.8 |
 | 1 | `LOWPASS` | cutoff 0.55 |
-| 2 | `REVERB` | time 0.7, wet-level 0.4, dry-level 0.8, highpass-cutoff 0.2 |
+| 2 | `REVERB` | time 0.7, wet-level 0.26, dry-level 0.8, highpass-cutoff 0.2 |
 
 </details>
 
@@ -84,7 +84,7 @@ This preset is about the samples. They play at half speed and an octave down wit
 Wide, drifting echoes melt into a soft hall: smooth, evolving and moonlit.
 
 - **Handle:** DELAY time goes from 0.6 to 1. Echo time stretches, pitch smears.
-- **Shake:** REVERB wet-level goes from 0.35 to 0.9. Huge wash.
+- **Shake:** REVERB wet-level goes from 0.23 to 0.59. Huge wash.
 - **LFO:** sine (speed 0.1) moves DELAY cross-feed ±0.2. Slow swell in stereo width.
 - **Use it for:** ambient beds, long vowels, background textures under a track.
 - **Its sound:** sample 4, *Night Water*.
@@ -94,8 +94,8 @@ Wide, drifting echoes melt into a soft hall: smooth, evolving and moonlit.
 | Row | Effect | Settings |
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
-| 1 | `DELAY` | time 0.6, echo 0.5, lowpass-cutoff 0.45, highpass-cutoff 0.2, wet-level 0.35, dry-level 1, cross-feed 0.23 |
-| 2 | `REVERB` | time 0.8, wet-level 0.35, dry-level 0.8, highpass-cutoff 0.2 |
+| 1 | `DELAY` | time 0.6, echo 0.5, lowpass-cutoff 0.45, highpass-cutoff 0.2, wet-level 0.23, dry-level 1, cross-feed 0.19 |
+| 2 | `REVERB` | time 0.75, wet-level 0.23, dry-level 0.8, highpass-cutoff 0.2 |
 
 </details>
 

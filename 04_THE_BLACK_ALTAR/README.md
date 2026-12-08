@@ -87,7 +87,7 @@ Very low ring modulation becomes a mechanical throb; push it and the voice turns
 A big, saturated voice in a dark hall. Dramatic and powerful, made for the moment before the drop.
 
 - **Handle:** DIST amount goes from 5 to 23. Distortion builds.
-- **Shake:** REVERB wet-level goes from 0.3 to 0.9. Reverb floods.
+- **Shake:** REVERB wet-level goes from 0.2 to 0.6. Reverb floods.
 - **No LFO.** The handle and shake carry the movement.
 - **Use it for:** drops, climaxes, final words of a set.
 - **Its sound:** sample 4, *Invocation Loop*.
@@ -100,7 +100,7 @@ A big, saturated voice in a dark hall. Dramatic and powerful, made for the momen
 | 1 | `HIGHPASS` | cutoff 0.12 |
 | 2 | `DIST` | amount 5, mix 0.45 |
 | 3 | `LOWPASS` | cutoff 0.65 |
-| 4 | `REVERB` | time 0.7, wet-level 0.3, dry-level 0.85, highpass-cutoff 0.25 |
+| 4 | `REVERB` | time 0.7, wet-level 0.2, dry-level 0.85, highpass-cutoff 0.25 |
 
 </details>
 
