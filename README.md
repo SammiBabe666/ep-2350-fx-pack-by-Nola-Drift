@@ -127,3 +127,7 @@ All 16 are original and synthesized from scratch with `tools/make_samples.py`: n
 More detail: [Installation guide](MASTER_DOCUMENTATION/INSTALLATION_GUIDE.md) · [Effect reference](MASTER_DOCUMENTATION/EFFECT_REFERENCE.md) · [Sample manifest](MASTER_DOCUMENTATION/SAMPLE_MANIFEST.md) · [Testing checklist](MASTER_DOCUMENTATION/TESTING_CHECKLIST.md)
 
 Reference: [EP-2350 guide](https://teenage.engineering/guides/ep-2350)
+
+## Compliance
+
+Self-audited for intellectual property, licensing and trademark issues on 14 December 2026: see [COMPLIANCE_AUDIT.md](COMPLIANCE_AUDIT.md).
